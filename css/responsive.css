@@ -1,0 +1,106 @@
+/* ============================================================
+   responsive.css
+   All breakpoint overrides in one place.
+   Loaded last — overrides all section stylesheets.
+
+   Breakpoints:
+     1024px  Tablet landscape / small desktop
+      768px  Tablet portrait
+      480px  Large phone
+   ============================================================ */
+
+/* ── 1024px ─────────────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .services-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ── 768px ──────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  /* Global section padding */
+  .section {
+    padding: 72px 0;
+  }
+
+  /* Navbar — hide desktop links, show hamburger */
+  .nav-links,
+  .nav-cta .btn {
+    display: none;
+  }
+  .hamburger {
+    display: flex;
+  }
+
+  /* Hero — stack vertically, illustration first */
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+  .hero-illustration {
+    order: -1;
+  }
+  .hero-illustration svg {
+    max-width: 320px;
+  }
+
+  /* Capabilities — single column */
+  .vp-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Services — single column */
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Use cases — stack content above diagram */
+  .uc-panel.active {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .uc-visual {
+    min-height: 220px;
+  }
+
+  /* About — single column */
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  /* Footer — single column */
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .footer-bottom {
+    flex-direction: column;
+  }
+  .footer-sdg {
+    text-align: left;
+  }
+}
+
+/* ── 480px ──────────────────────────────────────────────── */
+@media (max-width: 480px) {
+  /* Hero CTAs stack */
+  .hero-ctas {
+    flex-direction: column;
+  }
+  .hero-ctas .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* Contact CTA button */
+  .contact-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* Office pills wrap tightly */
+  .offices-row {
+    gap: 6px;
+  }
+}

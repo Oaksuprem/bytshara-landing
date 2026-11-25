@@ -1,0 +1,114 @@
+/* ============================================================
+   about.css
+   About section — two-column layout: narrative left,
+   offices and SDG commitment right.
+   Depends on: tokens.css, utilities.css
+   ============================================================ */
+
+#about {
+  background: var(--grey);
+}
+
+/* ── Two-column layout ──────────────────────────────────── */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 72px;
+  align-items: start;
+}
+
+/* ── Left column ────────────────────────────────────────── */
+.about-left p {
+  font-size: .97rem;
+  color: var(--grey-text);
+  line-height: 1.8;
+  margin-bottom: var(--space-6);
+}
+
+/* ── Right column ───────────────────────────────────────── */
+.about-right {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+/* ── Offices block ──────────────────────────────────────── */
+.offices-label {
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--green);
+  margin-bottom: var(--space-4);
+}
+
+.offices-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.office-card {
+  background: var(--white);
+  border: 1px solid var(--grey-mid);
+  border-radius: var(--radius);
+  padding: var(--space-4) var(--space-5);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.office-card-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.office-flag {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--grey);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+}
+
+.office-name {
+  font-size: .9rem;
+  font-weight: 700;
+  color: var(--black);
+}
+
+.office-country {
+  font-size: .78rem;
+  color: var(--grey-text);
+}
+
+/* ── SDG block ──────────────────────────────────────────── */
+.sdg-block {
+  background: var(--white);
+  border: 1px solid var(--grey-mid);
+  border-radius: var(--radius);
+  padding: var(--space-6);
+}
+
+.sdg-block p {
+  font-size: .88rem;
+  color: var(--grey-text);
+  line-height: 1.7;
+  margin-bottom: var(--space-4);
+}
+
+/* 17-colour UN SDG strip */
+.sdg-strip {
+  display: flex;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  height: 6px;
+}
+
+.sdg-strip span {
+  flex: 1;
+}

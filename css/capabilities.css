@@ -1,0 +1,62 @@
+/* ============================================================
+   capabilities.css
+   Value propositions / capabilities section — 2×2 card grid.
+   Depends on: tokens.css, utilities.css
+   ============================================================ */
+
+#capabilities {
+  background: var(--white);
+}
+
+.vp-header {
+  margin-bottom: var(--space-14);
+}
+
+/* ── 2×2 grid ───────────────────────────────────────────── */
+.vp-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-6);
+}
+
+/* ── Card ───────────────────────────────────────────────── */
+.vp-card {
+  background: var(--white);
+  border: 1px solid var(--grey-mid);
+  border-left: 3px solid var(--green);
+  border-radius: var(--radius);
+  padding: var(--space-8);
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--transition), transform var(--transition);
+}
+
+.vp-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+/* ── Icon container ─────────────────────────────────────── */
+.vp-icon {
+  width: 44px;
+  height: 44px;
+  background: var(--green-light);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--space-5);
+}
+
+/* ── Card text ──────────────────────────────────────────── */
+.vp-card h3 {
+  font-size: var(--text-md);
+  font-weight: 700;
+  color: var(--black);
+  margin-bottom: 10px;
+}
+
+.vp-card p {
+  font-size: .9rem;
+  color: var(--grey-text);
+  line-height: 1.65;
+}
