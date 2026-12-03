@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 54" role="img" aria-label="Download on the App Store">
+  <!-- Badge body -->
+  <rect width="180" height="54" rx="8" fill="#0A0A0A"/>
+  <rect x=".75" y=".75" width="178.5" height="52.5" rx="7.25" fill="none" stroke="#444" stroke-width="1.5"/>
+
+  <!-- Apple logo mark (white) -->
+  <g transform="translate(14, 9)" fill="#FFFFFF">
+    <!-- Apple body -->
+    <path d="M18 6.2C16.6 6.2 14.9 7 13.9 8.1 13 9.1 12.3 10.6 12.5 12.1 14.1 12.2 15.8 11.3 16.8 10.2 17.7 9.2 18.3 7.7 18 6.2Z"/>
+    <path d="M18.5 12.5C16.4 12.4 14.6 13.7 13.6 13.7 12.6 13.7 11 12.5 9.3 12.5 7.1 12.6 5 13.9 3.8 16 1.4 20.3 3.2 26.7 5.5 30.2 6.7 31.9 8.1 33.8 10 33.7 11.8 33.7 12.5 32.6 14.7 32.6 16.9 32.6 17.5 33.7 19.4 33.7 21.3 33.6 22.5 31.9 23.7 30.2 25.1 28.2 25.7 26.3 25.7 26.2 25.6 26.2 22.3 24.9 22.3 21.1 22.2 17.9 24.8 16.3 25 16.2 23.5 14.1 21.1 12.6 18.5 12.5Z"/>
+  </g>
+
+  <!-- Text block -->
+  <text x="48" y="22" font-family="Inter, system-ui, sans-serif" font-size="8.5" font-weight="400" fill="#CCCCCC" letter-spacing=".3">DOWNLOAD ON THE</text>
+  <text x="48" y="39" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="600" fill="#FFFFFF" letter-spacing="-.3">App Store</text>
+</svg>
