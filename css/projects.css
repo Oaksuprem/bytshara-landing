@@ -167,14 +167,14 @@
 .badge-coming-soon {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 8px 16px;
+  gap: 8px;
+  padding: 10px 18px;
   border-radius: var(--radius);
   border: 1px solid rgba(255,255,255,.12);
   background: rgba(255,255,255,.04);
-  font-size: .78rem;
+  font-size: .82rem;
   font-weight: 600;
-  color: #78716C;
+  color: #A8A29E;
   letter-spacing: .02em;
 }
 
